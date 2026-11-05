@@ -19,7 +19,7 @@ secrets_manager_secret_name = "rentzone-app-dev-secrests"
 multi_az_deployment          = "false"
 database_instance_identifier = "app-db"
 database_instance_class      = "db.t2.micro"
-publicly_accessible          = 
+publicly_accessible          = "false"
 
 # acm variables
 domain_name       = "devopsprojects.ca"
